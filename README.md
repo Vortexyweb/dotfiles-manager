@@ -1,99 +1,92 @@
-# 📁 Dotfiles Manager
+# 🎯 Dotfiles Manager | Gerenciador de Dotfiles
 
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green?logo=node.js)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-> 🔄 Backup and sync your dotfiles across machines using intelligent symlinks.
+## 🚀 O que é o Dotfiles Manager?
+Faça backup e sincronize seus dotfiles entre computadores usando symlinks inteligentes. O Dotfiles Manager simplifica o processo de gerenciar seus arquivos de configuração entre múltiplas máquinas, criando symlinks do seu diretório home para um backup centralizado.
 
-## 📋 Description
+## ⚡ Funcionalidades Principais
+- **Symlinks Inteligentes** — Cria symlinks automaticamente para os arquivos gerenciados
+- **Backup** — Faça backup de todos os dotfiles com um único comando
+- **Sincronização** — Restaure dotfiles em uma nova máquina instantaneamente
+- **Arquivo** — Crie arquivos tar.gz para fácil transferência
+- **Remoção** — Pare de gerenciar arquivos sem perdê-los
+- **Informações** — Visualize a configuração e o status atual
+- **Seguro** — Backup de arquivos existentes antes de criar symlinks
 
-Dotfiles Manager simplifies the process of managing your configuration files across multiple machines. It creates symlinks from your home directory to a centralized backup, making it easy to keep your dotfiles in sync using Git or cloud storage.
+## 🛠️ Tecnologias Utilizadas
+- **Node.js** — Ambiente de execução
+- [Commander.js](https://github.com/tj/commander.js) — Framework de CLI
+- [Chalk](https://github.com/chalk/chalk) — Estilização de strings no terminal
+- [Ora](https://github.com/sindresorhus/ora) — Spinners elegantes para o terminal
 
-## ✨ Features
-
-- 🔗 **Smart Symlinks** - Automatically creates symlinks for managed files
-- 💾 **Backup** - Safely backup all dotfiles with one command
-- 🔄 **Sync** - Restore dotfiles on a new machine instantly
-- 📦 **Archive** - Create tar.gz archives for easy transfer
-- 🗑️ **Remove** - Stop managing files without losing them
-- ℹ️ **Info** - View current configuration and status
-- 🔒 **Safe** - Backs up existing files before creating symlinks
-
-## 🛠️ Technologies
-
-- Node.js
-- [Commander.js](https://github.com/tj/commander.js) - CLI framework
-- [Chalk](https://github.com/chalk/chalk) - Terminal string styling
-- [Ora](https://github.com/sindresorhus/ora) - Elegant terminal spinners
-
-## 📥 Installation
+## 📦 Como Usar
 
 ```bash
-# Clone the repository
-git clone https://github.com/yourusername/dotfiles-manager.git
-
-# Navigate to the project
-cd dotfiles-manager
-
-# Install dependencies
-npm install
-
-# Link globally (optional)
-npm link
-```
-
-## 🚀 Usage
-
-```bash
-# Initialize dotfiles directory
+# Inicializar o diretório de dotfiles
 dotfiles init
 
-# Add files to manage
+# Adicionar arquivos para gerenciar
 dotfiles add ~/.bashrc
 dotfiles add ~/.vimrc
 dotfiles add ~/.gitconfig --name gitconfig
 
-# List managed files
+# Listar arquivos gerenciados
 dotfiles list
 
-# Sync: backup local changes
+# Sincronizar: backup das alterações locais
 dotfiles sync
 
-# Sync: restore from backup
+# Sincronizar: restaurar a partir do backup
 dotfiles sync --restore
 
-# Create backup archive
+# Criar arquivo de backup
 dotfiles backup
 
-# Restore from archive
+# Restaurar a partir de um arquivo
 dotfiles restore ~/dotfiles-backup-1234567890.tar.gz
 
-# Remove from management
+# Remover do gerenciamento
 dotfiles remove bashrc
 
-# Show info
+# Exibir informações
 dotfiles info
 ```
 
-## 📁 Project Structure
+## 🔧 Como Instalar e Rodar Localmente
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/yourusername/dotfiles-manager.git
+```
+
+2. Navegue até o projeto e instale as dependências:
+```bash
+cd dotfiles-manager
+npm install
+```
+
+3. (Opcional) Instale globalmente:
+```bash
+npm link
+```
+
+## 📁 Estrutura do Projeto
 
 ```
 dotfiles-manager/
-├── index.js        # Main CLI logic
-├── package.json    # Dependencies
-├── LICENSE         # MIT License
-└── README.md       # This file
+├── index.js        # Lógica principal do CLI
+├── package.json    # Dependências
+├── LICENSE         # Licença MIT
+└── README.md       # Este arquivo
 ```
 
-## 📄 License
+## 👤 Autor
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[Nyox](https://github.com/yourusername) — Desenvolvedor apaixonado por ferramentas de produtividade para desenvolvedores.
 
-## 🤝 Contributing
+## 📄 Licença
 
-Contributions are welcome! Feel free to open an issue or submit a pull request.
-
----
-
-Made with ❤️ by [Nyox](https://github.com/yourusername)
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
