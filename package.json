@@ -1,0 +1,21 @@
+{
+  "name": "dotfiles-manager",
+  "version": "1.0.0",
+  "description": "CLI tool to backup and sync dotfiles between machines using symlinks",
+  "main": "index.js",
+  "bin": {
+    "dotfiles": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["dotfiles", "sync", "backup", "symlinks", "cli"],
+  "author": "Nyox",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  }
+}
